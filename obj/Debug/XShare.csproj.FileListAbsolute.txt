@@ -1,0 +1,16 @@
+G:\C# Projects\XShare\bin\Debug\XShare.exe.config
+G:\C# Projects\XShare\bin\Debug\XShare.exe
+G:\C# Projects\XShare\bin\Debug\XShare.pdb
+G:\C# Projects\XShare\obj\Debug\XShare.csproj.AssemblyReference.cache
+G:\C# Projects\XShare\obj\Debug\XShare.Properties.Resources.resources
+G:\C# Projects\XShare\obj\Debug\XShare.csproj.GenerateResource.cache
+G:\C# Projects\XShare\obj\Debug\XShare.csproj.CoreCompileInputs.cache
+G:\C# Projects\XShare\obj\Debug\XShare.exe
+G:\C# Projects\XShare\obj\Debug\XShare.pdb
+G:\C# Projects\XShare\obj\Debug\XShare.frm_Select_Share_Type__Directory_Or_File_.resources
+G:\C# Projects\XShare\obj\Debug\XShare.ShareOptions.resources
+G:\C# Projects\XShare\obj\Debug\XShare.QRCode_Generator_Form.resources
+G:\C# Projects\XShare\bin\Debug\QRCoder.dll
+G:\C# Projects\XShare\bin\Debug\QRCoder.xml
+G:\C# Projects\XShare\obj\Debug\XShare.csproj.Up2Date
+G:\C# Projects\XShare\obj\Debug\XShare.exe.config
